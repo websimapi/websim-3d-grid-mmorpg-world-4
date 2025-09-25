@@ -1,0 +1,4152 @@
+{
+  "blocks": [
+    {
+      "x": -1,
+      "y": 0,
+      "z": -1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "color": "00fffb",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 0,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 1,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -1,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -2,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -2,
+      "color": "f2f2f2",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": -3,
+      "color": "f2f2f2",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": -4,
+      "color": "f2f2f2",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -5,
+      "color": "f2f2f2",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "color": "f2f2f2",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "color": "f2f2f2",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 3,
+      "color": "f2f2f2",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 4,
+      "color": "f2f2f2",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 1,
+      "color": "f2f2f2",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 2,
+      "color": "f2f2f2",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 3,
+      "color": "f2f2f2",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 4,
+      "color": "f2f2f2",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -2,
+      "color": "f2f2f2",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": -3,
+      "color": "f2f2f2",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -4,
+      "color": "f2f2f2",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": -5,
+      "color": "f2f2f2",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -1,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": -2,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": -4,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": -3,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": -2,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": -1,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 3,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 2,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 1,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -8,
+      "y": 0,
+      "z": 0,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 5,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 6,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 5,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 6,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 7,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 7,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 7,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 7,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 3,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 2,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 1,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": 0,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": -4,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": -3,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": -2,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 7,
+      "y": 0,
+      "z": -1,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -6,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": -7,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": -6,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": -7,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -8,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": -8,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -8,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -8,
+      "color": "2139b0",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": -3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -4,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": -4,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": -5,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": -5,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": -6,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -7,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -6,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": -5,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": -5,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": -4,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -4,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -4,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -6,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -5,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": -6,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": -7,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": -7,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -7,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -6,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": -5,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": -6,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": -5,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": -4,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -5,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": -4,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": -2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": -2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": -3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": -3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": -2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": -2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": -1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": -1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": -1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": -1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": -1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 0,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 0,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 0,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 0,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "z": 1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 5,
+      "y": 0,
+      "z": 2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 4,
+      "y": 0,
+      "z": 3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 4,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 3,
+      "y": 0,
+      "z": 4,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 2,
+      "y": 0,
+      "z": 5,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 5,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 1,
+      "y": 0,
+      "z": 6,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 6,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 5,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 5,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 6,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 6,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 5,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 5,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 4,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 4,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -2,
+      "y": 0,
+      "z": 4,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 4,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": 0,
+      "y": 0,
+      "z": 2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -1,
+      "y": 0,
+      "z": 2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": 0,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": -1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -7,
+      "y": 0,
+      "z": -2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": -2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": -3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -4,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": -3,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": -2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": -2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": -1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": -1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": -1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": -1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -6,
+      "y": 0,
+      "z": 0,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 0,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 0,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 0,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -3,
+      "y": 0,
+      "z": 1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -4,
+      "y": 0,
+      "z": 2,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    },
+    {
+      "x": -5,
+      "y": 0,
+      "z": 1,
+      "color": "00fbff",
+      "type": "half",
+      "orientation": "north"
+    }
+  ],
+  "assets": [],
+  "assetLibrary": [],
+  "textures": [],
+  "actionHistory": [
+    {
+      "description": "Placed half block at -1,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-1,0,-1",
+        "position": {
+          "x": -1,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,-1",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,0",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,0",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -1,0,0",
+      "data": {
+        "type": "placeBlock",
+        "key": "-1,0,0",
+        "position": {
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Changed block color at -1,0,0",
+      "data": {
+        "type": "changeBlockColor",
+        "block": {
+          "metadata": {
+            "version": 4.5,
+            "type": "Object",
+            "generator": "Object3D.toJSON"
+          },
+          "geometries": [
+            {
+              "uuid": "431EB69A-DD63-4E58-95BE-9FE90ECD8136",
+              "type": "BoxGeometry",
+              "width": 1,
+              "height": 0.5,
+              "depth": 1,
+              "widthSegments": 1,
+              "heightSegments": 1,
+              "depthSegments": 1
+            }
+          ],
+          "materials": [
+            {
+              "uuid": "3E793E40-21B2-4666-95DC-CC0C27B19AFE",
+              "type": "MeshPhongMaterial",
+              "color": 65531,
+              "emissive": 0,
+              "specular": 1118481,
+              "shininess": 30,
+              "reflectivity": 1,
+              "refractionRatio": 0.98,
+              "depthFunc": 3,
+              "depthTest": true,
+              "depthWrite": true,
+              "colorWrite": true,
+              "stencilWrite": false,
+              "stencilWriteMask": 255,
+              "stencilFunc": 519,
+              "stencilRef": 0,
+              "stencilFuncMask": 255,
+              "stencilFail": 7680,
+              "stencilZFail": 7680,
+              "stencilZPass": 7680
+            }
+          ],
+          "object": {
+            "uuid": "3F366FD2-3ED4-4A3A-8101-C8E81A1053DF",
+            "type": "Mesh",
+            "userData": {
+              "initialColor": "00fbff",
+              "blockType": "half",
+              "orientation": "north",
+              "key": "-1,0,0"
+            },
+            "layers": 1,
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -0.5,
+              0.25,
+              0.5,
+              1
+            ],
+            "geometry": "431EB69A-DD63-4E58-95BE-9FE90ECD8136",
+            "material": "3E793E40-21B2-4666-95DC-CC0C27B19AFE"
+          }
+        },
+        "key": "-1,0,0",
+        "previousColor": "00fbff",
+        "newColor": "00fffb"
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,0",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,0",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": 0
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Changed block color at -2,0,0",
+      "data": {
+        "type": "changeBlockColor",
+        "block": {
+          "metadata": {
+            "version": 4.5,
+            "type": "Object",
+            "generator": "Object3D.toJSON"
+          },
+          "geometries": [
+            {
+              "uuid": "1D412CF4-D61A-4672-A4CD-1134380FDCDA",
+              "type": "BoxGeometry",
+              "width": 1,
+              "height": 0.5,
+              "depth": 1,
+              "widthSegments": 1,
+              "heightSegments": 1,
+              "depthSegments": 1
+            }
+          ],
+          "materials": [
+            {
+              "uuid": "A119393E-A029-4634-ADCF-E7BDB2F2E1D0",
+              "type": "MeshPhongMaterial",
+              "color": 2177456,
+              "emissive": 0,
+              "specular": 1118481,
+              "shininess": 30,
+              "reflectivity": 1,
+              "refractionRatio": 0.98,
+              "depthFunc": 3,
+              "depthTest": true,
+              "depthWrite": true,
+              "colorWrite": true,
+              "stencilWrite": false,
+              "stencilWriteMask": 255,
+              "stencilFunc": 519,
+              "stencilRef": 0,
+              "stencilFuncMask": 255,
+              "stencilFail": 7680,
+              "stencilZFail": 7680,
+              "stencilZPass": 7680
+            }
+          ],
+          "object": {
+            "uuid": "3FC54ECD-9FFA-484D-BB8D-093D6AEECC45",
+            "type": "Mesh",
+            "userData": {
+              "initialColor": "00fffb",
+              "blockType": "half",
+              "orientation": "north",
+              "key": "-2,0,0"
+            },
+            "layers": 1,
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -1.5,
+              0.25,
+              0.5,
+              1
+            ],
+            "geometry": "1D412CF4-D61A-4672-A4CD-1134380FDCDA",
+            "material": "A119393E-A029-4634-ADCF-E7BDB2F2E1D0"
+          }
+        },
+        "key": "-2,0,0",
+        "previousColor": "00fffb",
+        "newColor": "2139b0"
+      }
+    },
+    {
+      "description": "Placed half block at -1,0,1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-1,0,1",
+        "position": {
+          "x": -1,
+          "y": 0,
+          "z": 1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 1,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "1,0,-1",
+        "position": {
+          "x": 1,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,-2",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Changed block color at 0,0,-2",
+      "data": {
+        "type": "changeBlockColor",
+        "block": {
+          "metadata": {
+            "version": 4.5,
+            "type": "Object",
+            "generator": "Object3D.toJSON"
+          },
+          "geometries": [
+            {
+              "uuid": "C27CC682-49B1-4541-8859-264747FC8C25",
+              "type": "BoxGeometry",
+              "width": 1,
+              "height": 0.5,
+              "depth": 1,
+              "widthSegments": 1,
+              "heightSegments": 1,
+              "depthSegments": 1
+            }
+          ],
+          "materials": [
+            {
+              "uuid": "3FAD8AC2-62B4-4FD6-8C11-8992DC3D63AA",
+              "type": "MeshPhongMaterial",
+              "color": 4874969,
+              "emissive": 0,
+              "specular": 1118481,
+              "shininess": 30,
+              "reflectivity": 1,
+              "refractionRatio": 0.98,
+              "depthFunc": 3,
+              "depthTest": true,
+              "depthWrite": true,
+              "colorWrite": true,
+              "stencilWrite": false,
+              "stencilWriteMask": 255,
+              "stencilFunc": 519,
+              "stencilRef": 0,
+              "stencilFuncMask": 255,
+              "stencilFail": 7680,
+              "stencilZFail": 7680,
+              "stencilZPass": 7680
+            }
+          ],
+          "object": {
+            "uuid": "0F21D669-58D7-435E-8E26-9050576F79A2",
+            "type": "Mesh",
+            "userData": {
+              "initialColor": "2139b0",
+              "blockType": "half",
+              "orientation": "north",
+              "key": "0,0,-2"
+            },
+            "layers": 1,
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              0.25,
+              -1.5,
+              1
+            ],
+            "geometry": "C27CC682-49B1-4541-8859-264747FC8C25",
+            "material": "3FAD8AC2-62B4-4FD6-8C11-8992DC3D63AA"
+          }
+        },
+        "key": "0,0,-2",
+        "previousColor": "2139b0",
+        "newColor": "4a62d9"
+      }
+    },
+    {
+      "description": "Selected color #2139b0 from block at 1,0,-1",
+      "data": {}
+    },
+    {
+      "description": "Removed block at 0,0,-2",
+      "data": {
+        "type": "removeBlock",
+        "key": "0,0,-2",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -2
+        }
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,-2",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Changed block color at 0,0,-2",
+      "data": {
+        "type": "changeBlockColor",
+        "block": {
+          "metadata": {
+            "version": 4.5,
+            "type": "Object",
+            "generator": "Object3D.toJSON"
+          },
+          "geometries": [
+            {
+              "uuid": "B1CCB18E-462F-4788-AED9-08B1793E7805",
+              "type": "BoxGeometry",
+              "width": 1,
+              "height": 0.5,
+              "depth": 1,
+              "widthSegments": 1,
+              "heightSegments": 1,
+              "depthSegments": 1
+            }
+          ],
+          "materials": [
+            {
+              "uuid": "5BDC4F9A-EE05-4668-8D5A-AAF50E9A7F9A",
+              "type": "MeshPhongMaterial",
+              "color": 14738943,
+              "emissive": 0,
+              "specular": 1118481,
+              "shininess": 30,
+              "reflectivity": 1,
+              "refractionRatio": 0.98,
+              "depthFunc": 3,
+              "depthTest": true,
+              "depthWrite": true,
+              "colorWrite": true,
+              "stencilWrite": false,
+              "stencilWriteMask": 255,
+              "stencilFunc": 519,
+              "stencilRef": 0,
+              "stencilFuncMask": 255,
+              "stencilFail": 7680,
+              "stencilZFail": 7680,
+              "stencilZPass": 7680
+            }
+          ],
+          "object": {
+            "uuid": "0B86046A-EC46-4186-9CE0-2BE292771AAD",
+            "type": "Mesh",
+            "userData": {
+              "initialColor": "2139b0",
+              "blockType": "half",
+              "orientation": "north",
+              "key": "0,0,-2"
+            },
+            "layers": 1,
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0.5,
+              0.25,
+              -1.5,
+              1
+            ],
+            "geometry": "B1CCB18E-462F-4788-AED9-08B1793E7805",
+            "material": "5BDC4F9A-EE05-4668-8D5A-AAF50E9A7F9A"
+          }
+        },
+        "key": "0,0,-2",
+        "previousColor": "2139b0",
+        "newColor": "e0e5ff"
+      }
+    },
+    {
+      "description": "Selected color #2139b0 from block at 1,0,-1",
+      "data": {}
+    },
+    {
+      "description": "Removed block at 0,0,-2",
+      "data": {
+        "type": "removeBlock",
+        "key": "0,0,-2",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -2
+        }
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,-2",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,-2",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Changed block color at -2,0,-2",
+      "data": {
+        "type": "changeBlockColor",
+        "block": {
+          "metadata": {
+            "version": 4.5,
+            "type": "Object",
+            "generator": "Object3D.toJSON"
+          },
+          "geometries": [
+            {
+              "uuid": "2DEBA39C-162B-4885-A340-71485262E4E4",
+              "type": "BoxGeometry",
+              "width": 1,
+              "height": 0.5,
+              "depth": 1,
+              "widthSegments": 1,
+              "heightSegments": 1,
+              "depthSegments": 1
+            }
+          ],
+          "materials": [
+            {
+              "uuid": "2D7B403A-2FD1-4D49-A926-BB271E0929E1",
+              "type": "MeshPhongMaterial",
+              "color": 15921906,
+              "emissive": 0,
+              "specular": 1118481,
+              "shininess": 30,
+              "reflectivity": 1,
+              "refractionRatio": 0.98,
+              "depthFunc": 3,
+              "depthTest": true,
+              "depthWrite": true,
+              "colorWrite": true,
+              "stencilWrite": false,
+              "stencilWriteMask": 255,
+              "stencilFunc": 519,
+              "stencilRef": 0,
+              "stencilFuncMask": 255,
+              "stencilFail": 7680,
+              "stencilZFail": 7680,
+              "stencilZPass": 7680
+            }
+          ],
+          "object": {
+            "uuid": "DF207DA9-257C-4E5B-A788-D8E1F0BA07C2",
+            "type": "Mesh",
+            "userData": {
+              "initialColor": "2139b0",
+              "blockType": "half",
+              "orientation": "north",
+              "key": "-2,0,-2"
+            },
+            "layers": 1,
+            "matrix": [
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              0,
+              0,
+              0,
+              1,
+              0,
+              -1.5,
+              0.25,
+              -1.5,
+              1
+            ],
+            "geometry": "2DEBA39C-162B-4885-A340-71485262E4E4",
+            "material": "2D7B403A-2FD1-4D49-A926-BB271E0929E1"
+          }
+        },
+        "key": "-2,0,-2",
+        "previousColor": "2139b0",
+        "newColor": "f2f2f2"
+      }
+    },
+    {
+      "description": "Placed half block at -3,0,-3",
+      "data": {
+        "type": "placeBlock",
+        "key": "-3,0,-3",
+        "position": {
+          "x": -3,
+          "y": 0,
+          "z": -3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -4,0,-4",
+      "data": {
+        "type": "placeBlock",
+        "key": "-4,0,-4",
+        "position": {
+          "x": -4,
+          "y": 0,
+          "z": -4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -5,0,-5",
+      "data": {
+        "type": "placeBlock",
+        "key": "-5,0,-5",
+        "position": {
+          "x": -5,
+          "y": 0,
+          "z": -5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 1,0,1",
+      "data": {
+        "type": "placeBlock",
+        "key": "1,0,1",
+        "position": {
+          "x": 1,
+          "y": 0,
+          "z": 1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 2,0,2",
+      "data": {
+        "type": "placeBlock",
+        "key": "2,0,2",
+        "position": {
+          "x": 2,
+          "y": 0,
+          "z": 2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 3,0,3",
+      "data": {
+        "type": "placeBlock",
+        "key": "3,0,3",
+        "position": {
+          "x": 3,
+          "y": 0,
+          "z": 3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 4,0,4",
+      "data": {
+        "type": "placeBlock",
+        "key": "4,0,4",
+        "position": {
+          "x": 4,
+          "y": 0,
+          "z": 4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,1",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": 1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -3,0,2",
+      "data": {
+        "type": "placeBlock",
+        "key": "-3,0,2",
+        "position": {
+          "x": -3,
+          "y": 0,
+          "z": 2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -4,0,3",
+      "data": {
+        "type": "placeBlock",
+        "key": "-4,0,3",
+        "position": {
+          "x": -4,
+          "y": 0,
+          "z": 3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -5,0,4",
+      "data": {
+        "type": "placeBlock",
+        "key": "-5,0,4",
+        "position": {
+          "x": -5,
+          "y": 0,
+          "z": 4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 1,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "1,0,-2",
+        "position": {
+          "x": 1,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 2,0,-3",
+      "data": {
+        "type": "placeBlock",
+        "key": "2,0,-3",
+        "position": {
+          "x": 2,
+          "y": 0,
+          "z": -3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 3,0,-4",
+      "data": {
+        "type": "placeBlock",
+        "key": "3,0,-4",
+        "position": {
+          "x": 3,
+          "y": 0,
+          "z": -4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 4,0,-5",
+      "data": {
+        "type": "placeBlock",
+        "key": "4,0,-5",
+        "position": {
+          "x": 4,
+          "y": 0,
+          "z": -5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,-1",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Selected color #2139b0 from block at -2,0,0",
+      "data": {}
+    },
+    {
+      "description": "Removed block at -2,0,-1",
+      "data": {
+        "type": "removeBlock",
+        "key": "-2,0,-1",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": -1
+        }
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,-1",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -1,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "-1,0,-2",
+        "position": {
+          "x": -1,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 1,0,0",
+      "data": {
+        "type": "placeBlock",
+        "key": "1,0,0",
+        "position": {
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,1",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,1",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -6,0,-4",
+      "data": {
+        "type": "placeBlock",
+        "key": "-6,0,-4",
+        "position": {
+          "x": -6,
+          "y": 0,
+          "z": -4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -7,0,-3",
+      "data": {
+        "type": "placeBlock",
+        "key": "-7,0,-3",
+        "position": {
+          "x": -7,
+          "y": 0,
+          "z": -3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -8,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "-8,0,-2",
+        "position": {
+          "x": -8,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -8,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-8,0,-1",
+        "position": {
+          "x": -8,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -6,0,3",
+      "data": {
+        "type": "placeBlock",
+        "key": "-6,0,3",
+        "position": {
+          "x": -6,
+          "y": 0,
+          "z": 3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -7,0,2",
+      "data": {
+        "type": "placeBlock",
+        "key": "-7,0,2",
+        "position": {
+          "x": -7,
+          "y": 0,
+          "z": 2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -8,0,1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-8,0,1",
+        "position": {
+          "x": -8,
+          "y": 0,
+          "z": 1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -8,0,0",
+      "data": {
+        "type": "placeBlock",
+        "key": "-8,0,0",
+        "position": {
+          "x": -8,
+          "y": 0,
+          "z": 0
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -4,0,5",
+      "data": {
+        "type": "placeBlock",
+        "key": "-4,0,5",
+        "position": {
+          "x": -4,
+          "y": 0,
+          "z": 5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -3,0,6",
+      "data": {
+        "type": "placeBlock",
+        "key": "-3,0,6",
+        "position": {
+          "x": -3,
+          "y": 0,
+          "z": 6
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 3,0,5",
+      "data": {
+        "type": "placeBlock",
+        "key": "3,0,5",
+        "position": {
+          "x": 3,
+          "y": 0,
+          "z": 5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 2,0,6",
+      "data": {
+        "type": "placeBlock",
+        "key": "2,0,6",
+        "position": {
+          "x": 2,
+          "y": 0,
+          "z": 6
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 1,0,7",
+      "data": {
+        "type": "placeBlock",
+        "key": "1,0,7",
+        "position": {
+          "x": 1,
+          "y": 0,
+          "z": 7
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,7",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,7",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 7
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,7",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,7",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": 7
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -1,0,7",
+      "data": {
+        "type": "placeBlock",
+        "key": "-1,0,7",
+        "position": {
+          "x": -1,
+          "y": 0,
+          "z": 7
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 5,0,3",
+      "data": {
+        "type": "placeBlock",
+        "key": "5,0,3",
+        "position": {
+          "x": 5,
+          "y": 0,
+          "z": 3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 6,0,2",
+      "data": {
+        "type": "placeBlock",
+        "key": "6,0,2",
+        "position": {
+          "x": 6,
+          "y": 0,
+          "z": 2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 7,0,1",
+      "data": {
+        "type": "placeBlock",
+        "key": "7,0,1",
+        "position": {
+          "x": 7,
+          "y": 0,
+          "z": 1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 7,0,0",
+      "data": {
+        "type": "placeBlock",
+        "key": "7,0,0",
+        "position": {
+          "x": 7,
+          "y": 0,
+          "z": 0
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 5,0,-4",
+      "data": {
+        "type": "placeBlock",
+        "key": "5,0,-4",
+        "position": {
+          "x": 5,
+          "y": 0,
+          "z": -4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 6,0,-3",
+      "data": {
+        "type": "placeBlock",
+        "key": "6,0,-3",
+        "position": {
+          "x": 6,
+          "y": 0,
+          "z": -3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 7,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "7,0,-2",
+        "position": {
+          "x": 7,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 7,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "7,0,-1",
+        "position": {
+          "x": 7,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 3,0,-6",
+      "data": {
+        "type": "placeBlock",
+        "key": "3,0,-6",
+        "position": {
+          "x": 3,
+          "y": 0,
+          "z": -6
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 2,0,-7",
+      "data": {
+        "type": "placeBlock",
+        "key": "2,0,-7",
+        "position": {
+          "x": 2,
+          "y": 0,
+          "z": -7
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -4,0,-6",
+      "data": {
+        "type": "placeBlock",
+        "key": "-4,0,-6",
+        "position": {
+          "x": -4,
+          "y": 0,
+          "z": -6
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -3,0,-7",
+      "data": {
+        "type": "placeBlock",
+        "key": "-3,0,-7",
+        "position": {
+          "x": -3,
+          "y": 0,
+          "z": -7
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,-8",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,-8",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": -8
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -1,0,-8",
+      "data": {
+        "type": "placeBlock",
+        "key": "-1,0,-8",
+        "position": {
+          "x": -1,
+          "y": 0,
+          "z": -8
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,-8",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,-8",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -8
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 1,0,-8",
+      "data": {
+        "type": "placeBlock",
+        "key": "1,0,-8",
+        "position": {
+          "x": 1,
+          "y": 0,
+          "z": -8
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Selected color #00fbff from block at -1,0,-1",
+      "data": {}
+    },
+    {
+      "description": "Placed half block at -1,0,-3",
+      "data": {
+        "type": "placeBlock",
+        "key": "-1,0,-3",
+        "position": {
+          "x": -1,
+          "y": 0,
+          "z": -3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,-3",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,-3",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": -3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,-4",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,-4",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": -4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -3,0,-4",
+      "data": {
+        "type": "placeBlock",
+        "key": "-3,0,-4",
+        "position": {
+          "x": -3,
+          "y": 0,
+          "z": -4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -3,0,-5",
+      "data": {
+        "type": "placeBlock",
+        "key": "-3,0,-5",
+        "position": {
+          "x": -3,
+          "y": 0,
+          "z": -5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -4,0,-5",
+      "data": {
+        "type": "placeBlock",
+        "key": "-4,0,-5",
+        "position": {
+          "x": -4,
+          "y": 0,
+          "z": -5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -3,0,-6",
+      "data": {
+        "type": "placeBlock",
+        "key": "-3,0,-6",
+        "position": {
+          "x": -3,
+          "y": 0,
+          "z": -6
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,-7",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,-7",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": -7
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,-6",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,-6",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": -6
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,-5",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,-5",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": -5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -1,0,-5",
+      "data": {
+        "type": "placeBlock",
+        "key": "-1,0,-5",
+        "position": {
+          "x": -1,
+          "y": 0,
+          "z": -5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -1,0,-4",
+      "data": {
+        "type": "placeBlock",
+        "key": "-1,0,-4",
+        "position": {
+          "x": -1,
+          "y": 0,
+          "z": -4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,-3",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,-3",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 1,0,-3",
+      "data": {
+        "type": "placeBlock",
+        "key": "1,0,-3",
+        "position": {
+          "x": 1,
+          "y": 0,
+          "z": -3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 1,0,-4",
+      "data": {
+        "type": "placeBlock",
+        "key": "1,0,-4",
+        "position": {
+          "x": 1,
+          "y": 0,
+          "z": -4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,-4",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,-4",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,-6",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,-6",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -6
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,-5",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,-5",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -1,0,-6",
+      "data": {
+        "type": "placeBlock",
+        "key": "-1,0,-6",
+        "position": {
+          "x": -1,
+          "y": 0,
+          "z": -6
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -1,0,-7",
+      "data": {
+        "type": "placeBlock",
+        "key": "-1,0,-7",
+        "position": {
+          "x": -1,
+          "y": 0,
+          "z": -7
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,-7",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,-7",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -7
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 1,0,-7",
+      "data": {
+        "type": "placeBlock",
+        "key": "1,0,-7",
+        "position": {
+          "x": 1,
+          "y": 0,
+          "z": -7
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 1,0,-6",
+      "data": {
+        "type": "placeBlock",
+        "key": "1,0,-6",
+        "position": {
+          "x": 1,
+          "y": 0,
+          "z": -6
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 1,0,-5",
+      "data": {
+        "type": "placeBlock",
+        "key": "1,0,-5",
+        "position": {
+          "x": 1,
+          "y": 0,
+          "z": -5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 2,0,-6",
+      "data": {
+        "type": "placeBlock",
+        "key": "2,0,-6",
+        "position": {
+          "x": 2,
+          "y": 0,
+          "z": -6
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 2,0,-5",
+      "data": {
+        "type": "placeBlock",
+        "key": "2,0,-5",
+        "position": {
+          "x": 2,
+          "y": 0,
+          "z": -5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 2,0,-4",
+      "data": {
+        "type": "placeBlock",
+        "key": "2,0,-4",
+        "position": {
+          "x": 2,
+          "y": 0,
+          "z": -4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 3,0,-5",
+      "data": {
+        "type": "placeBlock",
+        "key": "3,0,-5",
+        "position": {
+          "x": 3,
+          "y": 0,
+          "z": -5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 4,0,-4",
+      "data": {
+        "type": "placeBlock",
+        "key": "4,0,-4",
+        "position": {
+          "x": 4,
+          "y": 0,
+          "z": -4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 3,0,-3",
+      "data": {
+        "type": "placeBlock",
+        "key": "3,0,-3",
+        "position": {
+          "x": 3,
+          "y": 0,
+          "z": -3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 2,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "2,0,-2",
+        "position": {
+          "x": 2,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 3,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "3,0,-2",
+        "position": {
+          "x": 3,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 4,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "4,0,-2",
+        "position": {
+          "x": 4,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 4,0,-3",
+      "data": {
+        "type": "placeBlock",
+        "key": "4,0,-3",
+        "position": {
+          "x": 4,
+          "y": 0,
+          "z": -3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 5,0,-3",
+      "data": {
+        "type": "placeBlock",
+        "key": "5,0,-3",
+        "position": {
+          "x": 5,
+          "y": 0,
+          "z": -3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 5,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "5,0,-2",
+        "position": {
+          "x": 5,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 5,0.5,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "5,0.5,-2",
+        "position": {
+          "x": 5,
+          "y": 0.5,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 6,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "6,0,-2",
+        "position": {
+          "x": 6,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 6,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "6,0,-1",
+        "position": {
+          "x": 6,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 5,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "5,0,-1",
+        "position": {
+          "x": 5,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 4,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "4,0,-1",
+        "position": {
+          "x": 4,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 3,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "3,0,-1",
+        "position": {
+          "x": 3,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 2,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "2,0,-1",
+        "position": {
+          "x": 2,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 2,0,0",
+      "data": {
+        "type": "placeBlock",
+        "key": "2,0,0",
+        "position": {
+          "x": 2,
+          "y": 0,
+          "z": 0
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 4,0,0",
+      "data": {
+        "type": "placeBlock",
+        "key": "4,0,0",
+        "position": {
+          "x": 4,
+          "y": 0,
+          "z": 0
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 3,0,0",
+      "data": {
+        "type": "placeBlock",
+        "key": "3,0,0",
+        "position": {
+          "x": 3,
+          "y": 0,
+          "z": 0
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 5,0,0",
+      "data": {
+        "type": "placeBlock",
+        "key": "5,0,0",
+        "position": {
+          "x": 5,
+          "y": 0,
+          "z": 0
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 6,0,0",
+      "data": {
+        "type": "placeBlock",
+        "key": "6,0,0",
+        "position": {
+          "x": 6,
+          "y": 0,
+          "z": 0
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 6,0,1",
+      "data": {
+        "type": "placeBlock",
+        "key": "6,0,1",
+        "position": {
+          "x": 6,
+          "y": 0,
+          "z": 1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 5,0,1",
+      "data": {
+        "type": "placeBlock",
+        "key": "5,0,1",
+        "position": {
+          "x": 5,
+          "y": 0,
+          "z": 1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 4,0,1",
+      "data": {
+        "type": "placeBlock",
+        "key": "4,0,1",
+        "position": {
+          "x": 4,
+          "y": 0,
+          "z": 1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 2,0,1",
+      "data": {
+        "type": "placeBlock",
+        "key": "2,0,1",
+        "position": {
+          "x": 2,
+          "y": 0,
+          "z": 1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 3,0,1",
+      "data": {
+        "type": "placeBlock",
+        "key": "3,0,1",
+        "position": {
+          "x": 3,
+          "y": 0,
+          "z": 1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 3,0,2",
+      "data": {
+        "type": "placeBlock",
+        "key": "3,0,2",
+        "position": {
+          "x": 3,
+          "y": 0,
+          "z": 2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 4,0,2",
+      "data": {
+        "type": "placeBlock",
+        "key": "4,0,2",
+        "position": {
+          "x": 4,
+          "y": 0,
+          "z": 2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 5,0,2",
+      "data": {
+        "type": "placeBlock",
+        "key": "5,0,2",
+        "position": {
+          "x": 5,
+          "y": 0,
+          "z": 2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 4,0,3",
+      "data": {
+        "type": "placeBlock",
+        "key": "4,0,3",
+        "position": {
+          "x": 4,
+          "y": 0,
+          "z": 3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 2,0,3",
+      "data": {
+        "type": "placeBlock",
+        "key": "2,0,3",
+        "position": {
+          "x": 2,
+          "y": 0,
+          "z": 3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 1,0,2",
+      "data": {
+        "type": "placeBlock",
+        "key": "1,0,2",
+        "position": {
+          "x": 1,
+          "y": 0,
+          "z": 2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 1,0,3",
+      "data": {
+        "type": "placeBlock",
+        "key": "1,0,3",
+        "position": {
+          "x": 1,
+          "y": 0,
+          "z": 3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 2,0,4",
+      "data": {
+        "type": "placeBlock",
+        "key": "2,0,4",
+        "position": {
+          "x": 2,
+          "y": 0,
+          "z": 4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 3,0,4",
+      "data": {
+        "type": "placeBlock",
+        "key": "3,0,4",
+        "position": {
+          "x": 3,
+          "y": 0,
+          "z": 4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 1,0,4",
+      "data": {
+        "type": "placeBlock",
+        "key": "1,0,4",
+        "position": {
+          "x": 1,
+          "y": 0,
+          "z": 4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 2,0,5",
+      "data": {
+        "type": "placeBlock",
+        "key": "2,0,5",
+        "position": {
+          "x": 2,
+          "y": 0,
+          "z": 5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 1,0,5",
+      "data": {
+        "type": "placeBlock",
+        "key": "1,0,5",
+        "position": {
+          "x": 1,
+          "y": 0,
+          "z": 5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 1,0,6",
+      "data": {
+        "type": "placeBlock",
+        "key": "1,0,6",
+        "position": {
+          "x": 1,
+          "y": 0,
+          "z": 6
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,6",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,6",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 6
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,5",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,5",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -1,0,5",
+      "data": {
+        "type": "placeBlock",
+        "key": "-1,0,5",
+        "position": {
+          "x": -1,
+          "y": 0,
+          "z": 5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -1,0,6",
+      "data": {
+        "type": "placeBlock",
+        "key": "-1,0,6",
+        "position": {
+          "x": -1,
+          "y": 0,
+          "z": 6
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,6",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,6",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": 6
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,5",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,5",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": 5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -3,0,5",
+      "data": {
+        "type": "placeBlock",
+        "key": "-3,0,5",
+        "position": {
+          "x": -3,
+          "y": 0,
+          "z": 5
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -3,0,4",
+      "data": {
+        "type": "placeBlock",
+        "key": "-3,0,4",
+        "position": {
+          "x": -3,
+          "y": 0,
+          "z": 4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -4,0,4",
+      "data": {
+        "type": "placeBlock",
+        "key": "-4,0,4",
+        "position": {
+          "x": -4,
+          "y": 0,
+          "z": 4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -3,0,3",
+      "data": {
+        "type": "placeBlock",
+        "key": "-3,0,3",
+        "position": {
+          "x": -3,
+          "y": 0,
+          "z": 3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,2",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,2",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": 2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,3",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,3",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": 3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -2,0,4",
+      "data": {
+        "type": "placeBlock",
+        "key": "-2,0,4",
+        "position": {
+          "x": -2,
+          "y": 0,
+          "z": 4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -1,0,4",
+      "data": {
+        "type": "placeBlock",
+        "key": "-1,0,4",
+        "position": {
+          "x": -1,
+          "y": 0,
+          "z": 4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -1,0,3",
+      "data": {
+        "type": "placeBlock",
+        "key": "-1,0,3",
+        "position": {
+          "x": -1,
+          "y": 0,
+          "z": 3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,3",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,3",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,4",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,4",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at 0,0,2",
+      "data": {
+        "type": "placeBlock",
+        "key": "0,0,2",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": 2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -1,0,2",
+      "data": {
+        "type": "placeBlock",
+        "key": "-1,0,2",
+        "position": {
+          "x": -1,
+          "y": 0,
+          "z": 2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -5,0,3",
+      "data": {
+        "type": "placeBlock",
+        "key": "-5,0,3",
+        "position": {
+          "x": -5,
+          "y": 0,
+          "z": 3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -5,0,2",
+      "data": {
+        "type": "placeBlock",
+        "key": "-5,0,2",
+        "position": {
+          "x": -5,
+          "y": 0,
+          "z": 2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -6,0,2",
+      "data": {
+        "type": "placeBlock",
+        "key": "-6,0,2",
+        "position": {
+          "x": -6,
+          "y": 0,
+          "z": 2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -6,0,1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-6,0,1",
+        "position": {
+          "x": -6,
+          "y": 0,
+          "z": 1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -7,0,1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-7,0,1",
+        "position": {
+          "x": -7,
+          "y": 0,
+          "z": 1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -7,0,0",
+      "data": {
+        "type": "placeBlock",
+        "key": "-7,0,0",
+        "position": {
+          "x": -7,
+          "y": 0,
+          "z": 0
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -7,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-7,0,-1",
+        "position": {
+          "x": -7,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -7,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "-7,0,-2",
+        "position": {
+          "x": -7,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -6,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "-6,0,-2",
+        "position": {
+          "x": -6,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -6,0,-3",
+      "data": {
+        "type": "placeBlock",
+        "key": "-6,0,-3",
+        "position": {
+          "x": -6,
+          "y": 0,
+          "z": -3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -5,0,-4",
+      "data": {
+        "type": "placeBlock",
+        "key": "-5,0,-4",
+        "position": {
+          "x": -5,
+          "y": 0,
+          "z": -4
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -5,0,-3",
+      "data": {
+        "type": "placeBlock",
+        "key": "-5,0,-3",
+        "position": {
+          "x": -5,
+          "y": 0,
+          "z": -3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -4,0,-3",
+      "data": {
+        "type": "placeBlock",
+        "key": "-4,0,-3",
+        "position": {
+          "x": -4,
+          "y": 0,
+          "z": -3
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -4,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "-4,0,-2",
+        "position": {
+          "x": -4,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -5,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "-5,0,-2",
+        "position": {
+          "x": -5,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -3,0,-2",
+      "data": {
+        "type": "placeBlock",
+        "key": "-3,0,-2",
+        "position": {
+          "x": -3,
+          "y": 0,
+          "z": -2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -3,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-3,0,-1",
+        "position": {
+          "x": -3,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -4,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-4,0,-1",
+        "position": {
+          "x": -4,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -5,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-5,0,-1",
+        "position": {
+          "x": -5,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -6,0,-1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-6,0,-1",
+        "position": {
+          "x": -6,
+          "y": 0,
+          "z": -1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -6,0,0",
+      "data": {
+        "type": "placeBlock",
+        "key": "-6,0,0",
+        "position": {
+          "x": -6,
+          "y": 0,
+          "z": 0
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -5,0,0",
+      "data": {
+        "type": "placeBlock",
+        "key": "-5,0,0",
+        "position": {
+          "x": -5,
+          "y": 0,
+          "z": 0
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -4,0,0",
+      "data": {
+        "type": "placeBlock",
+        "key": "-4,0,0",
+        "position": {
+          "x": -4,
+          "y": 0,
+          "z": 0
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -3,0,0",
+      "data": {
+        "type": "placeBlock",
+        "key": "-3,0,0",
+        "position": {
+          "x": -3,
+          "y": 0,
+          "z": 0
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -3,0,1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-3,0,1",
+        "position": {
+          "x": -3,
+          "y": 0,
+          "z": 1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -4,0,1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-4,0,1",
+        "position": {
+          "x": -4,
+          "y": 0,
+          "z": 1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -4,0,2",
+      "data": {
+        "type": "placeBlock",
+        "key": "-4,0,2",
+        "position": {
+          "x": -4,
+          "y": 0,
+          "z": 2
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Placed half block at -5,0,1",
+      "data": {
+        "type": "placeBlock",
+        "key": "-5,0,1",
+        "position": {
+          "x": -5,
+          "y": 0,
+          "z": 1
+        },
+        "blockType": "half"
+      }
+    },
+    {
+      "description": "Removed block at 5,0.5,-2",
+      "data": {
+        "type": "removeBlock",
+        "key": "5,0.5,-2",
+        "position": {
+          "x": 5,
+          "y": 0.5,
+          "z": -2
+        }
+      }
+    }
+  ]
+}
