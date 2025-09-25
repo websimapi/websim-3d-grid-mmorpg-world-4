@@ -339,8 +339,8 @@
       renderer.render(scene, camera);
     }
 
-    init();
-    animate();
+    document.body.innerHTML = '<div style="padding:24px;max-width:800px;margin:40px auto;font-family:Noto Sans,Arial;color:#fff;"><h1 style="margin:0 0 12px;font-weight:600;">Project Explanation</h1><textarea id="copyText" style="width:100%;height:320px;border:1px solid #444;background:#111;color:#fff;padding:12px;border-radius:8px;">World loads from level.json; blue skybox; camera auto-rotates once, zooms in from closer start, and broadcasts direction in degrees to parent via postMessage (also on request). User interaction stops auto-rotation and continues broadcasting. Any extra bottom-of-body divs are auto-hidden. Level editor tools/grid lines removed; placed blocks/assets are loaded from JSON.</textarea><button id="copyBtn" style="margin-top:12px;padding:10px 16px;border:1px solid #444;background:#222;color:#fff;border-radius:6px;cursor:pointer;">Copy to Clipboard</button></div>';
+    document.getElementById('copyBtn').onclick = () => navigator.clipboard.writeText(document.getElementById('copyText').value);
   </script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
 </body>
